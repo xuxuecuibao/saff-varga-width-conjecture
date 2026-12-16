@@ -9,11 +9,11 @@ Can an entire function of order greater than two have **every Taylor polynomial 
 
 In this preprint I construct an entire function of order $\frac{301}{150}>2$ and minimal type for which
 
-$$
+```math
 s_n(f;z)=\sum_{j=0}^{n}a_jz^j\ne 0
 \qquad\text{whenever }\quad
-\operatorname{Re}z>0,\quad |\operatorname{Im}z|\le 1,\quad n\ge 0.
-$$
+\mathrm{Re}\,z>0,\quad |\mathrm{Im}\,z|\le 1,\quad n\ge 0.
+```
 
 The same example answers three versions of the width problem. It also separates two conclusions in Hayman and Lingham's Problem 2.59. The common zero-free region forces the power series to converge everywhere, but the proposed bound on its order fails.
 
@@ -27,17 +27,17 @@ Their question asks whether this relation can be reversed. For a width proportio
 
 For $\beta,C>0$, define
 
-$$
-E_{\beta,C}=\{0\}\cup
-\left\{z\ne0: |z|^\beta |\operatorname{Arg}z|\le C\right\},
-\qquad -\pi<\operatorname{Arg}z\le\pi .
-$$
+```math
+E_{\beta,C}=\lbrace 0 \rbrace\cup
+\left\lbrace z\ne0: |z|^\beta |\mathrm{Arg}\,z|\le C\right\rbrace,
+\qquad -\pi<\mathrm{Arg}\,z\le\pi .
+```
 
 **Theorem 2.1.** For every $\beta,C>0$ and every order in the interval
 
-$$
+```math
 2\beta<\lambda<\frac{181}{90}\beta,
-$$
+```
 
 there is an entire function $f$ of order $\lambda$ and minimal type with $f(0)=1$ such that both $f$ and every section $s_n(f;\cdot)$ are zero-free throughout $E_{\beta,C}$. Minimal type means that $\log M_f(r)=o(r^\lambda)$, where $M_f(r)=\max_{|z|=r}|f(z)|$.
 
